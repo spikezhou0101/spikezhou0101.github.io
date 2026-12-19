@@ -1,5 +1,5 @@
-import { Vector3 as V, Plane, Sphere, Raycaster } from './assets/three.module.js';
-import { clamp } from './universe.js';
+import { Vector3 as V, Plane, Sphere, Raycaster } from './assets/three.module.js?v=ce1fa418de16';
+import { clamp } from './universe.js?v=8bb4d1a95590';
 
 const rel = new V(), diff = new V();
 // Radii and velocities are measured in the same world as the ship.

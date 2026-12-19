@@ -1,6 +1,6 @@
 // GitHub Pages guestbook. Issue URLs never contain private names or message text.
-import {CompactEncrypt,compactDecrypt,importJWK} from './jose.js';
-import {inboxPublic} from './inbox-public.js';
+import {CompactEncrypt,compactDecrypt,importJWK} from './jose.js?v=2727b58b0d3d';
+import {inboxPublic} from './inbox-public.js?v=8cd14ec9a4a8';
 
 const repo='spikezhou0101/spikezhou0101.github.io';
 export const issueRoot='https://github.com/'+repo+'/issues';

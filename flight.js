@@ -1,8 +1,8 @@
-import { Vector3 } from './assets/three.module.js';
-import { Pilot, HOBBIES, buildSystem, framing, orbitShape, moonOffset, project, blocked, clamp, MOON, BOOST } from './universe.js';
-import { AsteroidBelt, ImpactEffects } from './impacts.js';
-import { Debris } from './physics.js';
-import { colors, visuals } from './render.js';
+import { Vector3 } from './assets/three.module.js?v=ce1fa418de16';
+import { Pilot, HOBBIES, buildSystem, framing, orbitShape, moonOffset, project, blocked, clamp, MOON, BOOST } from './universe.js?v=8bb4d1a95590';
+import { AsteroidBelt, ImpactEffects } from './impacts.js?v=ea1386554fb3';
+import { Debris } from './physics.js?v=53cf5a82ce89';
+import { colors, visuals } from './render.js?v=ecdd00c689e7';
 
 const TAU=2*Math.PI, symbols=['user','atom','study','science','globe','heart'];
 const id=x=>document.getElementById(x);

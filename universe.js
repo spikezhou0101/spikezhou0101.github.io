@@ -1,4 +1,4 @@
-import { Vector3 as V, Quaternion, Euler, Ray, Sphere, PerspectiveCamera, CatmullRomCurve3 } from './assets/three.module.js';
+import { Vector3 as V, Quaternion, Euler, Ray, Sphere, PerspectiveCamera, CatmullRomCurve3 } from './assets/three.module.js?v=ce1fa418de16';
 
 const TAU = 2 * Math.PI, UP = new V(0, 1, 0);
 export const clamp = (x, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, x));

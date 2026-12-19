@@ -1,6 +1,6 @@
-import { Euler, Vector3 as V, Quaternion } from './assets/three.module.js';
-import { clamp } from './universe.js';
-import { collide } from './physics.js';
+import { Euler, Vector3 as V, Quaternion } from './assets/three.module.js?v=ce1fa418de16';
+import { clamp } from './universe.js?v=8bb4d1a95590';
+import { collide } from './physics.js?v=53cf5a82ce89';
 
 export const ROCK_COUNT=480;
 function seeded(seed){

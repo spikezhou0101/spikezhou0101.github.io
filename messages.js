@@ -1,6 +1,6 @@
-import {ShootingStar,skyWindow} from './comets.js';
-import {feed,issueRoot,parseIssue,prepareIssue,unlock,visibleNotes} from './letters.js';
-import {contacts} from './content.js';
+import {ShootingStar,skyWindow} from './comets.js?v=323fd6f3589e';
+import {feed,issueRoot,parseIssue,prepareIssue,unlock,visibleNotes} from './letters.js?v=1b9639a46dd2';
+import {contacts} from './content.js?v=e831b9594a7a';
 const dictionary={
  sealedHint:['署名和正文会在本机加密，站主用私钥阅读。GitHub 上会公开你的账号、时间和密文。','Your name and note are encrypted here for the owner. Your GitHub username, time and encrypted text will be public.','Подпись и текст шифруются на вашем устройстве для владельца. Имя на GitHub, время и шифротекст будут общедоступны.'],
  publicHint:['署名、正文、GitHub 账号和时间将在 GitHub 公开。其他访客可在星空里读到这条留言。','Your name, message, GitHub account and time will be public. Visitors can open your meteor here.','Подпись, текст, имя на GitHub и время будут видны всем. Посетители смогут открыть метеор.'],

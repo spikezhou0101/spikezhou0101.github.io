@@ -1,9 +1,9 @@
-import {photos,photoPath} from './photos.js';
-import {content,contacts} from './content.js';
-import {icon,words} from './text.js';
-import {colors} from './render.js';
-import {createFlight} from './flight.js';
-import {createGuestbook} from './messages.js';
+import {photos,photoPath} from './photos.js?v=aa9e6750a7e3';
+import {content,contacts} from './content.js?v=e831b9594a7a';
+import {icon,words} from './text.js?v=bed37525e940';
+import {colors} from './render.js?v=ecdd00c689e7';
+import {createFlight} from './flight.js?v=b4f07f11717e';
+import {createGuestbook} from './messages.js?v=8fe19bab54fb';
 const el=id=>document.getElementById(id), dlg=el('dialog'), modal=el('modal');
 const languages=['zh','en','ru'];
 const saved=(key,def)=>{try{return localStorage.getItem(key)||def}catch{return def}};

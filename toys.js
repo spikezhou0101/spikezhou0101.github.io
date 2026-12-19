@@ -1,4 +1,4 @@
-import * as T from './assets/three.module.js';
+import * as T from './assets/three.module.js?v=ce1fa418de16';
 const pi=Math.PI,up=new T.Vector3(0,1,0);
 const ice=0xe2f7ff, snow=0xfcfeff, gray=0x62769c, metal=0x344571, navy=0x151c44,
       orange=0xff6025,yellow=0xffbd22,coral=0xff4860,sea=0x00b9df,sky=0x61efff;
