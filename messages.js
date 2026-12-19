@@ -248,5 +248,5 @@ export function createGuestbook({el,t,icon,openBox,dlg,modal,lang,sound}){
  window.addEventListener('pagehide',()=>{if(key)lock()});
  window.addEventListener('pageshow',periodic);
  periodic();setInterval(periodic,121000);
- return {frame,open:write,relabel:()=>stars.forEach(label)};
+ return {frame,open:write,inbox:()=>key?list(0,true):owner(),relabel:()=>stars.forEach(label)};
 }

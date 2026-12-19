@@ -247,6 +247,8 @@ function fromHash(){
  const [part,photo]=location.hash.slice(1).split('/');
  const i=part==='interests'?5:part==='companies'?4:deepLinks.indexOf(part);
  if(part==='contact')contact();
+ else if(part==='messages')book.open();
+ else if(part==='inbox')book.inbox();
  else if(part==='photos')catalog();
  else if(i>=0)go(i,Math.max(0,data()[i].moons.findIndex(m=>m.image.id===photo)));
  else if(part==='top'||!part&&dlg.open){
